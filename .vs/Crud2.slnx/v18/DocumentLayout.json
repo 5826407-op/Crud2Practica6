@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|c:\\users\\aldah\\onedrive\\desktop\\profe arcides\\practica 6\\crud2\\alumnocrud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|solutionrelative:alumnocrud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\alumnocrud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|solutionrelative:alumnocrud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\materiacrud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|solutionrelative:materiacrud.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\materiacrud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA81AB1D-4906-4CF5-AD79-9B97ECF905CA}|Crud2.csproj|solutionrelative:materiacrud.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlumnoCrud.aspx",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\AlumnoCrud.aspx",
+              "RelativeDocumentMoniker": "AlumnoCrud.aspx",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\AlumnoCrud.aspx",
+              "RelativeToolTip": "AlumnoCrud.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-29T21:03:48.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlumnoCrud.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\AlumnoCrud.aspx.cs",
+              "RelativeDocumentMoniker": "AlumnoCrud.aspx.cs",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\AlumnoCrud.aspx.cs",
+              "RelativeToolTip": "AlumnoCrud.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T21:53:02.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MateriaCrud.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\MateriaCrud.aspx.cs",
+              "RelativeDocumentMoniker": "MateriaCrud.aspx.cs",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\MateriaCrud.aspx.cs",
+              "RelativeToolTip": "MateriaCrud.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T21:52:39.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MateriaCrud.aspx",
+              "DocumentMoniker": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\MateriaCrud.aspx",
+              "RelativeDocumentMoniker": "MateriaCrud.aspx",
+              "ToolTip": "C:\\Users\\aldah\\OneDrive\\Desktop\\Profe Arcides\\Practica 6\\Crud2\\MateriaCrud.aspx",
+              "RelativeToolTip": "MateriaCrud.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-29T21:04:08.295Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
